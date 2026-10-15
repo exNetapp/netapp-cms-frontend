@@ -1,0 +1,978 @@
+@media only screen and (max-width: 1500px) {
+	.banner {
+		padding: 14rem 8rem;
+	}
+}
+
+@media only screen and (max-width: 1400px) {
+	.banner {
+		padding: 14rem 6rem;
+	}
+
+	.banner h1.banner-heading {
+		font-size: 100px;
+	}
+
+	.ecosystem-wraper {
+		max-height: 28em;
+	}
+
+	.porfolio-logo {
+		width: 80%;
+		margin: 40px auto;
+	}
+}
+
+@media only screen and (max-width: 1399px) {
+
+	/* card css */
+	.e-card_front_side {
+		padding: 1em;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 12em;
+	}
+
+	.e-card-balls {
+		max-width: 10em;
+	}
+
+	.e-card_ball {
+		width: 1.4em;
+		height: 1.4em;
+	}
+
+	.e-detail {
+
+		font-size: 1.3rem;
+	}
+
+	.e-heading {
+
+		font-size: 4.5em;
+	}
+
+	.ecosystem-wraper {
+		max-height: 26em;
+	}
+}
+
+@media only screen and (min-width: 1280px) {
+
+	.container,
+	.container-fluid,
+	.container-lg,
+	.container-md,
+	.container-sm,
+	.container-xl,
+	.container-xxl {
+
+		padding-right: var(--bs-gutter-x, 2rem);
+		padding-left: var(--bs-gutter-x, 2rem);
+	}
+
+
+}
+
+/* 1366 X649 */
+@media only screen and (max-width: 1366px) {
+	.huge-heading {
+		font-size: 5rem;
+		line-height: 90px;
+	}
+
+	.statement--wrapper.large {
+		width: 25rem;
+		height: 25rem;
+		font-size: 8rem;
+	}
+
+	.huge-number {
+		font-size: 0.60em;
+		font-weight: 600;
+		line-height: .9em;
+		color: #ffffff;
+	}
+
+	.impact-logo-item {
+		width: 4rem;
+		height: 4rem;
+	}
+
+	impact-logo-item img {
+		width: 100%;
+	}
+
+	.heading2 {
+		font-size: 3.5rem;
+		font-weight: normal;
+		font-weight: 500;
+		font-family: 'f37_judgebold_extended';
+	}
+
+	.about.heading2 {
+		font-size: 35px;
+		line-height: 33px
+	}
+
+	.e-card_header {
+		margin-bottom: 1.50em;
+	}
+
+	.ecosystem-wraper {
+		max-height: 25em;
+	}
+
+	.e-card_front_side {
+		padding: 1.5em;
+	}
+
+	.c-title-40 {
+		font-size: 2.4em;
+	}
+
+	.c-title-100 {
+		font-size: 2.4em;
+	}
+
+	.e-card_ball {
+		width: 1.5em;
+		height: 1.5em;
+	}
+
+	.e-heading {
+		font-size: 4em;
+		position: absolute;
+
+	}
+
+	.e-card-balls {
+		grid-column-gap: 0.201em;
+		width: 100%;
+		max-width: 10em;
+	}
+
+	.c-divider {
+		margin-top: 2em;
+		margin-bottom: 2em;
+	}
+
+	.filter-btn-wrap .btn,
+	.custom-tabs .btn {
+		padding: 0.2rem 0.4rem;
+		font-size: 0.9rem;
+		border-radius: 2rem;
+	}
+}
+
+@media only screen and (min-width: 992px)and (max-width: 1280px) {
+	.navbar-expand-lg .navbar-nav .nav-link {
+		font-size: 1rem;
+	}
+
+	.banner h1.banner-heading {
+		font-size: 5rem;
+		line-height: 80px;
+	}
+
+	.banner {
+		padding: 12rem 4rem 10rem;
+	}
+
+	/* card css */
+	.ecosystem-wraper {
+		max-height: 23em;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 10em;
+	}
+
+	.ecosystem-card {
+		padding: 1em;
+		line-height: 75px;
+	}
+
+	.h-sub-heading {
+		color: #ffffff;
+		font-size: 1.4rem;
+	}
+
+	.c-title-40,
+	.c-title-100 {
+		font-size: 2.3em;
+	}
+
+	.e-card_header {
+		margin-bottom: 1em;
+	}
+
+	.c-divider {
+		margin-top: 2em;
+		margin-bottom: 2em;
+	}
+
+	.e-detail {
+		font-size: 1.2rem;
+	}
+
+	.e-card_tags {
+		flex-wrap: wrap;
+	}
+
+	.e-card-balls {
+		max-width: 5em;
+	}
+
+	.e-card_header.ee-balls {
+		margin-bottom: 1.5em;
+	}
+
+	.e-heading {
+		font-size: 4.2em;
+	}
+
+	.reviews_map_wrapper {
+		padding-top: 1rem;
+	}
+
+	.e-card-section {
+		height: 400vh;
+		min-height: 100vh;
+		background-color: #04070a;
+	}
+
+	.statement--wrapper {
+		aspect-ratio: 3;
+	}
+
+}
+
+@media (max-width: 992px) {
+	.huge-heading {
+		font-size: 4rem;
+		line-height: 79px;
+	}
+
+	.heading2 {
+		font-size: 2.5rem;
+		line-height: 40px;
+	}
+
+	.res-nav-bg {
+		background: #000000;
+	}
+
+	.custom-logo-link img {
+		max-width: 80% !important;
+	}
+
+	.navbar-light .navbar-nav .nav-link {
+		color: rgba(255, 255, 255, 8);
+		font-size: 1rem;
+	}
+
+	.navbar-collapse {
+		padding: 0 8px;
+	}
+
+	.navbar-expand-lg .navbar-nav .dropdown-menu,
+	.dropdown-toggle::after {
+		display: none;
+	}
+
+	.nav-item {
+		border-bottom: 1px solid #1f1f1f;
+	}
+
+	.nav-item:last-child {
+		border-bottom: 0px solid #1f1f1f;
+	}
+
+	.nav-item .nav-link {
+		padding: 1rem 1rem;
+	}
+
+	.nav-item .nav-link:hover {
+		background-color: #202020;
+	}
+
+	.dateail-wrap ul li {
+		list-style: disc;
+		font-size: 16px;
+	}
+
+
+	p {
+		font-size: 16px;
+		font-weight: 400;
+		letter-spacing: .5px;
+		line-height: 135%;
+		color: #000000;
+	}
+
+	.custom-modal-content {
+		background: #fff;
+	}
+
+	/* filter */
+	.filter-btn-wrap {
+		display: none;
+	}
+
+	.filters-select {
+		display: block;
+	}
+
+	/* about */
+	h2.about-huge-text {
+		font-size: 55px;
+		line-height: 65px;
+	}
+
+	.about.heading2 {
+		font-size: 28px;
+		line-height: 33px;
+	}
+}
+
+@media (max-width: 991px) {
+
+	.navbar .megamenu {
+		margin: inherit;
+	}
+
+	.maegamenu-inner .circle-img {
+		display: none;
+	}
+
+	.display-col-none {
+		display: none;
+	}
+
+	.banner h1.banner-heading {
+		font-size: 4.8rem;
+		line-height: 75px;
+	}
+
+	.banner {
+		padding: 12rem 3rem 10rem;
+	}
+
+	.navbar .megamenu {
+		max-width: inherit;
+		background: transparent
+	}
+
+	.menu-list {
+		padding: 0px;
+		border-radius: 0px;
+		margin-left: 0px;
+	}
+
+	.list-group-item {
+		border-bottom: 1px solid #171717;
+	}
+
+	/* card css */
+	.e-card-section-wrapper .container {}
+
+	.ecosystem-wraper {
+		max-height: 23em;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 10em;
+	}
+
+	.ecosystem-card {
+		padding: 1em;
+		line-height: 75px;
+	}
+
+	.h-sub-heading {
+		color: #ffffff;
+		font-size: 1.4rem;
+	}
+
+	.c-title-40,
+	.c-title-100 {
+		font-size: 2.3em;
+	}
+
+	.e-card_header {
+		margin-bottom: 1em;
+	}
+
+	.c-divider {
+		margin-top: 2em;
+		margin-bottom: 2em;
+	}
+
+	.e-detail {
+		font-size: 1.2rem;
+	}
+
+	.e-card_tags {
+		flex-wrap: wrap;
+	}
+
+	.e-card-balls {
+		max-width: 5em;
+	}
+
+	.e-card_header.ee-balls {
+		margin-bottom: 1.5em;
+	}
+
+	.e-heading {
+		font-size: 4.2em;
+	}
+
+	.reviews_map_wrapper {
+		padding-top: 1rem;
+	}
+
+	.e-card-section {
+		height: 400vh;
+		min-height: 100vh;
+		background-color: #04070a;
+	}
+
+	.statement--wrapper {
+		aspect-ratio: 3;
+	}
+
+	/* programmeOffering */
+	.programmeOffering-title h2 {
+		font-size: 4rem;
+		line-height: 4rem;
+	}
+
+	.p-offering-arrow-wrap {
+		min-height: 50px;
+	}
+}
+
+@media (min-width: 768px)and (max-width:992px) {
+
+	.container,
+	.container-md,
+	.container-sm {
+		max-width: 960px;
+	}
+}
+
+@media (max-width:880px) {
+	.banner {
+		padding: 12rem 2rem 10rem;
+	}
+
+	.banner h1.banner-heading {
+		font-size: 4.3rem;
+		line-height: 62px;
+	}
+
+	.h-sub-heading {
+		color: #ffffff;
+		font-size: 1.4rem;
+	}
+
+	/* card css */
+	.ecosystem-wraper {
+		max-height: 25em;
+	}
+
+	.e-card_ball {
+		width: 1.2em;
+		height: 1.2em;
+	}
+
+	.e-heading {
+		font-size: 3.8em;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 8em;
+	}
+
+	/* imapct */
+
+	.impact-logo-item:nth-child(1) {
+		transform: translate(-23rem, 0rem);
+		animation: element-blur 12.5s linear infinite 0s;
+	}
+
+	.impact-logo-item:nth-child(9) {
+		transform: translate(-2rem, -20rem);
+		animation: element-blur 12.5s linear infinite 9.0909090909s;
+	}
+
+}
+
+@media (max-width: 768px) {
+	.banner {
+		padding: 12rem 2rem 10rem;
+	}
+
+	.banner h1.banner-heading {
+		font-size: 4rem;
+		line-height: 60px;
+	}
+
+	.ecosystem-card .e-card_front_side,
+	.ecosystem-card .e-card_backfside {
+		display: block;
+		transition: none !important;
+		transform: none !important;
+	}
+
+	.ecosystem-card .e-card_backfside {
+		display: none;
+	}
+
+	.ecosystem-card .e-card_front_side {
+		display: block;
+	}
+
+	.ecosystem-card .e-card_front_side,
+	.ecosystem-card .e-card_backfside {
+		backface-visibility: hidden;
+		position: relative;
+		width: 100%;
+		height: 100%;
+		transform: none !important;
+	}
+
+	.ecosystem-card {
+		transform: none !important;
+	}
+
+	.heading3 {
+		font-size: 30px;
+		line-height: 30px;
+	}
+
+	.huge-heading {
+		font-size: 3.8rem;
+		line-height: 65px;
+	}
+
+	h2.about-huge-text {
+		font-size: 47px;
+		line-height: 57px;
+	}
+
+	.about.heading2 {
+		font-size: 40px;
+		line-height: 42px;
+	}
+
+	.p-offering-arrow-wrap {
+		display: none;
+	}
+
+	.programmeOffering-title span {
+		display: inline-block;
+	}
+
+	.programmeOffering-title h2 {
+		font-size: 3rem;
+		line-height: 3rem;
+	}
+}
+
+@media only screen and (max-width: 767px) {
+
+	.banner h1.banner-heading {
+		font-size: 4.8rem;
+		line-height: 70px;
+	}
+
+	.testimonial-list {
+		height: 26rem;
+	}
+
+
+	.statement--wrapper.large {
+		width: 20rem;
+		height: 20rem;
+		font-size: 7rem;
+	}
+
+	.statement--wrapper {
+		aspect-ratio: 3;
+		font-size: 4rem;
+	}
+
+	.navbar {
+
+		padding-top: 0rem;
+		padding-bottom: 0rem;
+	}
+
+	/* cards */
+	.res-text-center {
+		text-align: center;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 12em;
+	}
+
+	.ecosystem-wraper {
+		display: block;
+	}
+
+	.ecosystem-wraper {
+		max-height: inherit;
+		overflow: visible !important;
+	}
+
+	.ecosystem-card {
+		height: 500px;
+		width: 80%;
+		margin: auto;
+	}
+
+	.e-card_ball {
+		width: 1.5em;
+		height: 1.5em;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 12em;
+	}
+
+	/* imapct */
+	.impact-logo-item:nth-child(1) {
+		transform: translate(-17rem, 0rem);
+		animation: element-blur 12.5s linear infinite 0s;
+	}
+
+	.impact-logo-item:nth-child(3) {
+		transform: translate(13rem, -7rem);
+		animation: element-blur 12.5s linear infinite 2.2727272727s;
+	}
+
+	.impact-logo-item:nth-child(8) {
+		transform: translate(-19rem, -19rem);
+		animation: element-blur 12.5s linear infinite 7.9545454545s;
+	}
+
+	.impact-logo-item:nth-child(10) {
+		transform: translate(15rem, -19.1022719024rem);
+		animation: element-blur 12.5s linear infinite 10.2272727273s;
+	}
+
+	.testimonial-list {
+		margin-bottom: 0px;
+		padding: 0.8rem;
+	}
+
+	.testimonial-list h6 {
+		margin-bottom: 0px;
+	}
+
+	.testimonial-list .avtar-img img,
+	.testimonial-list .test-brand {
+		width: 80px;
+		height: 80px;
+	}
+
+	.block-card img {
+		width: 100%
+	}
+}
+
+@media only screen and (max-width:700px) {
+	.banner h1.banner-heading {
+		font-size: 4.2rem;
+		line-height: 65px;
+	}
+
+	.testimonial-list {
+		height: 28rem;
+	}
+
+	.linkdin-icon {
+		width: 35px;
+		height: 35px;
+	}
+
+	.linkdin-icon a {
+		color: #000000;
+		font-size: 1rem;
+	}
+}
+
+@media only screen and (max-width:690px) {
+	.banner h1.banner-heading {
+		font-size: 4rem;
+		line-height: 60px;
+	}
+
+	.testimonial-list .avtar-img img,
+	.testimonial-list .test-brand {
+		width: 60px;
+		height: 60px;
+	}
+
+	.testimonial-list h6 {
+		margin-bottom: 0px;
+	}
+}
+
+@media only screen and (max-width:667px) {
+	.custom-logo-link img {
+		max-width: 60% !important;
+	}
+
+}
+
+
+@media only screen and (max-width:575px) {
+	.top-header ul li {
+		display: inline-block;
+		padding: 8px 4px;
+	}
+
+	h1.innerpage-main-heading {
+		font-size: 3.8rem;
+		color: #ffffff;
+	}
+
+	.banner {
+		padding: 12rem 0.5rem 10rem;
+	}
+
+	.banner h1.banner-heading {
+		font-size: 3.4rem;
+		line-height: 60px;
+	}
+
+	.sub-heading {
+		font-size: 25px;
+	}
+
+	.heading5 {
+		line-height: 34px;
+		;
+	}
+
+	/* .heading2 {
+																																																																																																																																																																																																																																																																										       *     font-size: 3rem;
+																																																																																																																																																																																																																																																																										       *     } */
+	.huge-heading {
+		font-size: 3rem;
+		line-height: 65px;
+	}
+
+	h2.about-huge-text {
+		font-size: 39px;
+		line-height: 52px;
+	}
+
+	.about.heading2 {
+		font-size: 35px;
+		line-height: 37px;
+	}
+
+	.testimonial-list {
+		height: 24rem;
+	}
+
+	/* imapct */
+	.impact-logo-item:nth-child(1) {
+		transform: translate(-14rem, -4rem);
+	}
+
+	.impact-logo-item:nth-child(2) {
+		transform: translate(10rem, 12rem);
+	}
+
+	.impact-logo-item:nth-child(3) {
+		transform: translate(13rem, -7rem);
+	}
+
+	.impact-logo-item:nth-child(5) {
+		transform: translate(-11rem, 18.8937393589rem);
+	}
+
+	.impact-logo-item:nth-child(6) {
+		transform: translate(0rem, 4.5077209095rem);
+	}
+
+	.impact-logo-item:nth-child(7) {
+		transform: translate(-11rem, -22rem);
+	}
+
+	.impact-logo-item:nth-child(8) {
+		transform: translate(-14rem, -17rem);
+	}
+
+	.impact-logo-item:nth-child(10) {
+		transform: translate(15rem, -19.1022719024rem);
+	}
+
+	.portfolio-location {
+		margin-left: 0rem;
+		margin-right: 0rem;
+		position: relative;
+	}
+
+	.portfolio-icon {
+		width: 150px;
+		padding: 1px 0;
+		text-align: left;
+	}
+
+	.custom-modal {
+		width: 200px;
+		height: 30vh;
+	}
+
+	.button,
+	.button2,
+	.button3 {
+		font-weight: 400;
+		line-height: 1.5;
+		padding: 0.7rem 1rem;
+		font-size: 0.8rem;
+	}
+
+}
+
+@media only screen and (max-width:490px) {
+
+	.impact-logo-item {
+		width: 2.8rem;
+		height: 2.8rem;
+	}
+
+	.impact-logo-item:nth-child(3) {
+		transform: translate(6rem, -1rem);
+	}
+
+	.impact-logo-item:nth-child(7) {
+		transform: translate(-11rem, -17rem);
+	}
+
+	.impact-logo-item:nth-child(8) {
+		transform: translate(-12rem, -13rem);
+	}
+
+	.impact-logo-item:nth-child(9) {
+		transform: translate(7rem, -16rem);
+	}
+
+	.impact-logo-item:nth-child(10) {
+		transform: translate(-7rem, 12rem);
+	}
+}
+
+@media only screen and (max-width:480px) {
+	.huge-heading {
+		font-size: 2.5rem;
+		line-height: 45px;
+	}
+
+	/* cards */
+	.ecosystem-card {
+		height: 460px;
+		width: 90%;
+		margin: auto;
+	}
+
+	.e-detail {
+		font-size: 1.1rem;
+	}
+
+	.e-heading {
+		font-size: 3.5em;
+	}
+}
+
+@media only screen and (max-width:480px) {
+	.ecosystem-card {
+		height: 440px;
+		min-height: 440px;
+		width: 90%;
+		margin: auto;
+	}
+
+	.e-heading {
+		font-size: 3.2em;
+	}
+
+	.e-card_ball {
+		width: 1.3em;
+		height: 1.3em;
+	}
+
+	/* imapct */
+	.statement--wrapper.large {
+		width: 17rem;
+		height: 17rem;
+		font-size: 6rem;
+	}
+
+	.impact-label {
+		text-transform: uppercase;
+		font-size: 1rem;
+		color: #ffffff;
+	}
+}
+
+@media only screen and (max-width:420px) {
+	.impact-logos-wrapper {
+		z-index: -1;
+		pointer-events: none;
+		justify-content: center;
+		align-items: center;
+		width: 100%;
+		height: 100%;
+		display: flex;
+		position: absolute;
+		top: 15%;
+		bottom: 0%;
+		left: 0%;
+		right: 0%;
+	}
+
+	.t-title {
+		font-size: 16px;
+	}
+}
+
+@media only screen and (max-width:360px) {
+	.ecosystem-card {
+		height: 440px;
+		min-height: 440px;
+		width: 100%;
+		margin: auto;
+	}
+
+	.e-heading {
+		font-size: 3.1em;
+	}
+
+	.e-card_ball {
+		width: 1.3em;
+		height: 1.3em;
+	}
+
+	.e-card-balls_wrapper {
+		max-width: 9.5em;
+	}
+
+	.heading2 {
+		font-size: 2rem;
+		line-height: 35px;
+	}
+
+	.sub-heading {
+		font-size: 22px;
+	}
+}

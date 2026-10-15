@@ -1,0 +1,4 @@
+/* Site styles come from the legacy stylesheets in /public/assets/css. Form styles are added below. */
+
+/* Highlighted words inside the big statement heading (the editor wraps them in <span>). */
+h2.about-huge-text span { color: #d23af6; font-weight: 400; }
